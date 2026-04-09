@@ -1,5 +1,4 @@
-## 📊 Current Skills Assessment Summary (First Engineer)
-
+## 📊 Current Skills Assessment Summary
 | Strength | Gap |
 |----------|-----|
 | ✅ Databases SQL Server (57.1) – JOINs, WHERE, LIKE, views | ❌ Karma/Jasmine (0) – No testing experience |
